@@ -5,11 +5,11 @@ This page contains the configuration file reference for Velocitab. The config fi
 <summary>config.yml</summary>
 
 ```yaml
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃       Velocitab Config       ┃
-┃    Developed by William278   ┃
-┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-┗╸ Placeholders: %players_online%, %max_players_online%, %local_players_online%, %current_date%, %current_time%, %username%, %server%, %ping%, %prefix%, %suffix%, %role%
+# ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+# ┃       Velocitab Config       ┃
+# ┃    Developed by William278   ┃
+# ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+# ┗╸ Placeholders: %players_online%, %max_players_online%, %local_players_online%, %current_date%, %current_time%, %username%, %server%, %ping%, %prefix%, %suffix%, %role%
 
 headers:
   default: '&rainbow&Running Velocitab v(version) by William278'
@@ -17,14 +17,20 @@ footers:
   default: '[There are currently %players_online%/%max_players_online% players online](gray)'
 formats:
   default: '&7[%server%] &f%prefix%%username%'
+# The servers in each group of servers
 server_groups:
   default:
     - lobby1
     - lobby2
     - lobby3
+# All servers which are not in other groups will be put in the fallback group.
+# "false" will exclude them from Velocitab.
 fallback_enabled: true
+# The formats to use for the fallback group.
 fallback_group: 'default'
 enable_papi_hook: true
+# How often to periodically update the TAB list, including header and footer, for all users.
+# Will only update on player join/leave if set to 0.
 update_rate: 0
 ```
 
