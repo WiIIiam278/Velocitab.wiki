@@ -21,4 +21,4 @@ Placeholders can be included in the header, footer and player name format of the
 | `%debug_team_name%`      | Internal team value, used for list sorting    | `1_alpha_William2` |
 
 ## PlaceholderAPI support
-To use PlaceholderAPI placeholders in Velocitab, install [PAPIProxyBridge](https://modrinth.com/plugin/papiproxybridge) on your Velocity proxy and all Minecraft spigot servers on your network, and ensure the  PAPI hook option is enabled in your Velocitab [[Config File]]. You can then include PAPI placeholders in your foramts as you would any of the default placeholders.
+To use PlaceholderAPI placeholders in Velocitab, install the [PAPIProxyBridge](https://modrinth.com/plugin/papiproxybridge) library plugin on your Velocity proxy and all Minecraft spigot servers on your network, and ensure the  PAPI hook option is enabled in your Velocitab [[Config File]]. You can then include PAPI placeholders in your foramts as you would any of the default placeholders.
