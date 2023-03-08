@@ -1,0 +1,24 @@
+Velocitab supports a number of Placeholders that will be replaced with their respective proper values in-game. 
+
+If you need more than the default Placeholder set, you can additionally install PAPIProxyBridge on your proxy and spigot Minecraft servers and set the `enable_papi_hook` option in `config.yml` to `true` to use PlaceholderAPI placeholders in the formats.
+
+## Default placeholders
+Placeholders can be included in the header, footer and player name format of the TAB list. The following placeholders are supported out of the box:
+
+| Placeholder              | Description                                   | Example            |
+|--------------------------|-----------------------------------------------|--------------------|
+| `%players_online%`       | Players online on the proxy                   | `6`                |
+| `%max_players_online%`   | Player capacity of the proxy                  | `500`              |
+| `%local_players_online%` | Players online on the server the player is on | `3`                |
+| `%current_date%`         | Current real-world date of the server         | `24 Feb 2023`      |
+| `%current_time%`         | Current real-world time of the server         | `21:45:32`         |
+| `%username%`             | The player's username                         | `William278`       |
+| `%server%`               | Name of the server the player is on           | `alpha`            |
+| `%ping%`                 | Ping of the player (in ms)                    | `6`                |
+| `%prefix%`               | The player's prefix (from LuckPerms)          | `&4[Admin]`        |
+| `%suffix%`               | The player's suffix (from LuckPerms)          | `&c `              |
+| `%role%`                 | The player's primary LuckPerms group          | `admin`            |
+| `%debug_team_name%`      | Internal team value, used for list sorting    | `1_alpha_William2` |
+
+## PlaceholderAPI support
+To use PlaceholderAPI placeholders in Velocitab, install [PAPIProxyBridge](https://modrinth.com/plugin/papiproxybridge) on your Velocity proxy and all Minecraft spigot servers on your network, and ensure the  PAPI hook option is enabled in your Velocitab [`config.yml` file](Config File). You can then include PAPI placeholders in your foramts as you would any of the default placeholders.
