@@ -1,6 +1,8 @@
 ## Guides
 * 📚 [[Setup]]
 * 📄 [[Config File]]
+
+## Documentation
 * ✨ [[Formatting]]
 * ✍️ [[Placeholders]]
 * 👥 [[Server Groups]]
