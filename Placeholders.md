@@ -1,6 +1,4 @@
-Velocitab supports a number of Placeholders that will be replaced with their respective proper values in-game. 
-
-If you need more than the default Placeholder set, you can additionally install PAPIProxyBridge on your proxy and spigot Minecraft servers and set the `enable_papi_hook` option in `config.yml` to `true` to use PlaceholderAPI placeholders in the formats.
+Velocitab supports a number of Placeholders that will be replaced with their respective proper values in-game. In addition to the set of provided default Placeholders, you can make use of PlaceholderAPI and MiniPlaceholder-provided placeholders through special hooks.
 
 ## Default placeholders
 Placeholders can be included in the header, footer and player name format of the TAB list. The following placeholders are supported out of the box:
