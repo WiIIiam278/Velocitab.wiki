@@ -9,9 +9,9 @@ Please click through to the topic you wish to read about.
 * 📄 [[Config File]]
 
 ## Documentation
+* 👥 [[Server Groups]]
 * ✨ [[Formatting]]
 * ✍️ [[Placeholders]]
-* 👥 [[Server Groups]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/Velocitab)
