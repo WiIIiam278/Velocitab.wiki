@@ -12,5 +12,5 @@ Please click through to the topic you wish to read about.
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/Velocitab)
-* 📂 [Downloads](https://modrinth.com/plugin/velocitab)
+* 📂 [Download](https://modrinth.com/plugin/velocitab)
 * 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)
