@@ -40,11 +40,12 @@ update_rate: 0
 
 </details>
 
-## Server Groups
+## Details
+### Server Groups
 Which formatting to use for a player's TAB list is determined by the group they are on. See [[Server Groups]] for more information.
 
-## Formatting
+### Formatting
 Velocitab supports the full range of modern color formatting, including RGB colors and gradients, through either MineDown or MiniMessage syntax. See [[Formatting]] for more information.
 
-## Placeholders
+### Placeholders
 You can use various placeholders that will be replaced with values (for example, `%username%`) in your config. Support for PlaceholderAPI is also available through [a bridge library plugin](https://modrinth.com/plugin/papiproxybridge), as is the component-based MiniPlaceholders for users of that plugin with the MiniMessage formatter. See [[Placeholders]] for more information.
