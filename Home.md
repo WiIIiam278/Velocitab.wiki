@@ -7,8 +7,11 @@ Please click through to the topic you wish to read about.
 ## Guides
 * 📚 [[Setup]]
 * 📄 [[Config File]]
+
+## Documentation
 * ✨ [[Formatting]]
 * ✍️ [[Placeholders]]
+* 👥 [[Server Groups]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/Velocitab)
