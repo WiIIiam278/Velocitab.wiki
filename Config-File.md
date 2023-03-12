@@ -17,6 +17,8 @@ footers:
   default: '[There are currently %players_online%/%max_players_online% players online](gray)'
 formats:
   default: '&7[%server%] &f%prefix%%username%'
+# Which text formatter to use (MINEDOWN or MINIMESSAGE)
+formatting_type: MINEDOWN
 # The servers in each group of servers
 server_groups:
   default:
@@ -29,6 +31,8 @@ fallback_enabled: true
 # The formats to use for the fallback group.
 fallback_group: 'default'
 enable_papi_hook: true
+# If you are using MINIMESSAGE formatting, enable this to support MiniPlaceholders in formatting.
+enable_miniplaceholders_hook: true
 # How often to periodically update the TAB list, including header and footer, for all users.
 # Will only update on player join/leave if set to 0.
 update_rate: 0
