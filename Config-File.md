@@ -40,8 +40,11 @@ update_rate: 0
 
 </details>
 
-## Formatting
-Text is formatted using [MineDown](https://github.com/Phoenix616/MineDown), which supports the full range of RGB colors, gradients and text effects. Check the [MineDown Syntax Reference](https://github.com/Phoenix616/MineDown#syntax) for more details.
+## Server Groups
+Which formatting to use for a player's TAB list is determined by the group they are on. See [[Server Groups]] for more information.
 
-### Placeholders
-You can use various placeholders that will be replaced with values (for example, `%username%`) in your config, with additional support for PlaceholderAPI also available through [a bridge library plugin](https://modrinth.com/plugin/papiproxybridge). See [[Placeholders]] for more information.
+## Formatting
+Velocitab supports the full range of modern color formatting, including RGB colors and gradients, through either MineDown or MiniMessage syntax. See [[Formatting]] for more information.
+
+## Placeholders
+You can use various placeholders that will be replaced with values (for example, `%username%`) in your config. Support for PlaceholderAPI is also available through [a bridge library plugin](https://modrinth.com/plugin/papiproxybridge), as is the component-based MiniPlaceholders for users of that plugin with the MiniMessage formatter. See [[Placeholders]] for more information.
