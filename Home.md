@@ -10,8 +10,9 @@ Please click through to the topic you wish to read about.
 
 ## Documentation
 * 👥 [[Server Groups]]
-* ✨ [[Formatting]]
+* 🎨 [[Formatting]]
 * ✍️ [[Placeholders]]
+* ✨ [[Animations]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/Velocitab)

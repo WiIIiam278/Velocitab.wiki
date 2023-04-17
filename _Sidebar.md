@@ -4,8 +4,9 @@
 
 ## Documentation
 * 👥 [[Server Groups]]
-* ✨ [[Formatting]]
+* 🎨 [[Formatting]]
 * ✍️ [[Placeholders]]
+* ✨ [[Animations]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/Velocitab)

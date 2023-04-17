@@ -42,13 +42,19 @@ Once you've defined your groups, you can modify the `headers`, `footers` and `fo
 
 ```yaml
 headers:
-  lobbies: 'Welcome, %username%! Join a server to start!'
-  creative: '%username% is playing Creative!'
-  survival: '%username% is playing Survival!'
+  lobbies: 
+   - 'Welcome, %username%! Join a server to start!'
+  creative: 
+   - '%username% is playing Creative!'
+  survival: 
+   - '%username% is playing Survival!'
 footers:
-  lobbies: 'There are %players_online%players online!'
-  creative: 'Currently connected to a creative server: %server%!'
-  survival: 'Today is %current_date%!'
+  lobbies: 
+   - 'There are %players_online%players online!'
+  creative: 
+   - 'Currently connected to a creative server: %server%!'
+  survival: 
+   - 'Today is %current_date%!'
 formats:
   lobbies: '&8[Lobby] &7%username%'
   creative: '&e[Creative] &7[%server%] &f%prefix%%username%'
@@ -56,7 +62,25 @@ formats:
 ```
 </details>
 
-See [[Placeholders]] for how to use placeholders in these formats, and [[Formatting]] for how to format text with colors, etc.
+See [[Placeholders]] for how to use placeholders in these formats, and [[Formatting]] for how to format text with colors, and see [[Animations]] for how to create basic animations by adding more headers/footers to each group's list.
+
+### Adding new lines
+If you want to add a new line to your header or footer format, you can use `\n` to insert one &mdash; but since this gets messy quickly, there's an easier way using the YAML markup pipe character to declare a multiline string:
+
+<details>
+<summary>Multi-line headers/footers</summary>
+
+```yaml
+footers:
+  lobbies: 
+   - |
+   There are %players_online%players online!
+   I'm a second line
+   Third line, wohoo~!
+```
+</details>
+
+Formats must only utilise one line.
 
 ## Default group
 If a player isn't connected to a server on your network, their TAB menu will be formatted as per the formats defined by `fallback_group` set in `config.yml`, provided `fallback_enabled` is set to `true`.
