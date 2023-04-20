@@ -80,7 +80,7 @@ footers:
 ```
 </details>
 
-Formats must only utilise one line.
+Player name formats may only utilize one line.
 
 ## Default group
 If a player isn't connected to a server on your network, their TAB menu will be formatted as per the formats defined by `fallback_group` set in `config.yml`, provided `fallback_enabled` is set to `true`.
