@@ -42,7 +42,7 @@ server_display_names:
 enable_papi_hook: true
 # If you are using MINIMESSAGE formatting, enable this to support MiniPlaceholders in formatting.
 enable_miniplaceholders_hook: true
-# Whether to sort players in the TAB list. Requires Protocolize to be installed.
+# Whether to sort players in the TAB list.
 sort_players: true
 # Ordered list of elements by which players should be sorted. (ROLE_WEIGHT, ROLE_NAME and SERVER are supported)
 sort_players_by:
