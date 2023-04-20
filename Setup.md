@@ -1,8 +1,8 @@
 This page will walk you through installing Velocitab on a Velocity proxy server.
 
 ## Requirements
-* A Velocity proxy server
-* Backend Minecraft servers running Minecraft version 1.16.5 or newer&dagger;
+* A Velocity proxy server (running Velocity 3.2.0 or newer)
+* Backend Minecraft servers (running Minecraft version 1.16.5 or newer)&dagger;
 
 &dagger;_Servers that support clients with versions older than 1.16 are not supported, as Velocitab relies on dispatching protocol-compatible packets and modern 1.16 RGB chat color formatting. Users attempting to connect on earlier versions will cause errors to display in your proxy server console._
 
