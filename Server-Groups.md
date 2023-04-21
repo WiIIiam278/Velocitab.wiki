@@ -74,9 +74,9 @@ If you want to add a new line to your header or footer format, you can use `\n` 
 footers:
   lobbies: 
    - |
-   There are %players_online%players online!
-   I'm a second line
-   Third line, wohoo~!
+     There are %players_online%players online!
+     I'm a second line
+     Third line, woohoo~!
 ```
 </details>
 
