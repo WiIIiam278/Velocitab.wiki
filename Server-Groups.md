@@ -1,6 +1,6 @@
 Velocitab supports defining multiple server groups, each providing distinct formatting for players in the TAB list,
 alongside unique headers and footers. This is useful if you wish to display different information in TAB depending on
-the server a player is on. You can also set formatting to use for [[Nametags]] above players' heads per-group.
+the server a player is on. You can also set formatting to use for \[\[Nametags]] above players' heads per-group.
 
 ## Defining groups
 
@@ -29,7 +29,7 @@ rate to use for the group.
 
 You can define a list of headers and footers to use for each group. These will be cycled through at the rate defined
 by `header_footer_update_rate` in milliseconds. If you only want to use one header/footer, you can define a single
-element list. You can also use the `|` character to define a multi-line header/footer. See [[Animations]] for more
+element list. You can also use the `|` character to define a multi-line header/footer. See \[\[Animations]] for more
 information.
 
 ## Formats
@@ -44,7 +44,7 @@ information.
 </details>
 
 You can define a format to use for each group. This will be used to format the text of each player in the TAB list.
-See [[Formatting]] for more information.
+See \[\[Formatting]] for more information.
 Player formats may only utilize one line.
 
 ## Nametags
@@ -61,7 +61,7 @@ Player formats may only utilize one line.
 </details>
 
 You can define a nametag to use for each group. This will be used to format the text above each player's head.
-See [[Nametags]] for more information.
+See \[\[Nametags]] for more information.
 Player nametags may only utilize one line.
 
 ## Servers
@@ -92,6 +92,7 @@ The use of regex patterns is also valid since v1.6.4
 servers:
   - ^lobby-\d+$
 ```
+
 This will include all servers starting with `lobby-` and ending with any integer
 
 </details>
@@ -109,7 +110,7 @@ This will include all servers starting with `lobby-` and ending with any integer
 
 </details>
 
-You can define a list of sorting placeholders to use when sorting players in the TAB list. See [[Sorting]] for more
+You can define a list of sorting placeholders to use when sorting players in the TAB list. See \[\[Sorting]] for more
 information.
 
 ## Header/footer update rate
@@ -167,7 +168,6 @@ nametags will update in the TAB list. This will also determine how quickly the s
 
 You can define a placeholder update rate to use for each group, in milliseconds. This will determine how quickly the
 placeholders in the TAB list will update. The default is 1000 milliseconds (1 second).
-
 
 ## Example tab groups
 
@@ -235,13 +235,13 @@ groups:
     nametag_update_rate: 1000
     placeholder_update_rate: 1000
     only_list_players_in_same_server: false
-  ```
+```
 
 </details>
 
-See [[Placeholders]] for how to use placeholders in these formats, and [[Formatting]] for how to format text with
-colors, and see [[Animations]] for how to create basic animations by adding more headers/footers to each group's list.
-Note that some formatting limitations apply to nametags &mdash; [[Nametags]] for more information.
+See \[\[Placeholders]] for how to use placeholders in these formats, and \[\[Formatting]] for how to format text with
+colors, and see \[\[Animations]] for how to create basic animations by adding more headers/footers to each group's list.
+Note that some formatting limitations apply to nametags — \[\[Nametags]] for more information.
 
 ## Default group
 
@@ -268,4 +268,4 @@ fallback_group: 'lobbies'
 ## Placeholders Replacements
 
 Used to customize final result of placeholders based on placeholders values
-See [[Placeholders-Replacements]] for more information.
+See \[\[Placeholders-Replacements]] for more information.

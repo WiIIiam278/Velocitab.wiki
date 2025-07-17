@@ -1,7 +1,8 @@
-This page contains configuration file references for Velocitab. 
+This page contains configuration file references for Velocitab.
 The config file is located in `/plugins/velocitab/config.yml` and the tab groups file is located in `/plugins/velocitab/tab_groups.yml`
 
 ## Example config
+
 <details>
 <summary>config.yml</summary>
 
@@ -114,23 +115,31 @@ groups:
 </details>
 
 ## Details
+
 ### Server Groups
-Which formatting and the header/footer to use for a player's TAB list is determined by the group of servers they are currently connected to. See [[Server Groups]] for more information.
+
+Which formatting and the header/footer to use for a player's TAB list is determined by the group of servers they are currently connected to. See \[\[Server Groups]] for more information.
 
 ### Formatting
-Velocitab supports the full range of modern color formatting, including RGB colors and gradients, through either MineDown or MiniMessage syntax. See [[Formatting]] for more information.
+
+Velocitab supports the full range of modern color formatting, including RGB colors and gradients, through either MineDown or MiniMessage syntax. See \[\[Formatting]] for more information.
 
 ## Nametags
-As well as updating the text in the TAB menu, Velocitab supports updating player nametags (the text displayed above their heads). See [[Nametags]] for more information.
+
+As well as updating the text in the TAB menu, Velocitab supports updating player nametags (the text displayed above their heads). See \[\[Nametags]] for more information.
 
 ### Animations
+
 Velocitab supports basic header and footer animations by adding multiple frames of animation and setting the update rate to a value greater than 0.
 
 ### Placeholders
-You can use various placeholders that will be replaced with values (for example, `%username%`) in your config. Support for PlaceholderAPI is also available through [a bridge library plugin](https://modrinth.com/plugin/papiproxybridge), as is the component-based MiniPlaceholders for users of that plugin with the MiniMessage formatter. See [[Placeholders]] for more information.
+
+You can use various placeholders that will be replaced with values (for example, `%username%`) in your config. Support for PlaceholderAPI is also available through [a bridge library plugin](https://modrinth.com/plugin/papiproxybridge), as is the component-based MiniPlaceholders for users of that plugin with the MiniMessage formatter. See \[\[Placeholders]] for more information.
 
 ### Server Links
-For Minecraft 1.21+ clients, Velocitab supports specifying a list of URLs that will be sent to display in the player pause menu. See [[Server Links]] for more information.
+
+For Minecraft 1.21+ clients, Velocitab supports specifying a list of URLs that will be sent to display in the player pause menu. See \[\[Server Links]] for more information.
 
 ### Placeholder Replacements
-Velocitab supports replacing values of placeholders with other values. See [[Placeholders Replacements]] for more information.
+
+Velocitab supports replacing values of placeholders with other values. See \[\[Placeholders Replacements]] for more information.

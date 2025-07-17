@@ -4,7 +4,7 @@ is `<velocitab_condition|<condition>|<true>|<false>>` and the relational format 
 Currently, this system is only available for the `format` and `nametag` fields in the tab groups configuration.
 
 **Note:** The difference between the two is that relational placeholders are evaluated from the viewer's perspective, while the conditional placeholders are evaluated from the player's perspective.
-So if you have 200 players, if you use a conditional placeholder, the placeholder will be evaluated 200 times, while if you use a relational placeholder, it will be evaluated 200*200 = 40000 times.
+So if you have 200 players, if you use a conditional placeholder, the placeholder will be evaluated 200 times, while if you use a relational placeholder, it will be evaluated 200\*200 = 40000 times.
 Using relational placeholders could be really slow, so it is recommended to not use them unless you need them.
 
 ## Table of Conditional Placeholders
@@ -16,13 +16,12 @@ Using relational placeholders could be really slow, so it is recommended to not 
 | `<velocitab_condition:%player_ping% <= 50:Good Ping:Bad Ping>`                                                 | Checks if the player's ping is 50 or below. If true, displays "Good Ping", else "Bad Ping".                                         | `Good Ping` or `Bad Ping`                              |
 | `<velocitab_condition:%player_level% >= 30:High Level:Low Level>`                                              | Checks if the player's level is 30 or above. If true, displays "High Level", else "Low Level".                                      | `High Level` or `Low Level`                            |
 | `<velocitab_condition:%player_exp% >= 1000:XP Master:XP Novice>`                                               | Checks if the player has 1000 or more experience points. If true, displays "XP Master", else "XP Novice".                           | `XP Master` or `XP Novice`                             |
-| `<velocitab_condition:"%player_name%" == ''AlexDev_'' OR "%player_name%" == ''William278_'':VelocitabDev:>`    | Checks if the player's name is either "AlexDev_" or "William278". If true, displays "Developer", else "NotDev".                     | `Developer` or `NotDev`                                |                       
+| `<velocitab_condition:"%player_name%" == ''AlexDev_'' OR "%player_name%" == ''William278_'':VelocitabDev:>`    | Checks if the player's name is either "AlexDev\_" or "William278". If true, displays "Developer", else "NotDev".                     | `Developer` or `NotDev`                                |\
 | `<velocitab_condition:"%player_gamemode%" == ''CREATIVE'':Creative Mode:Not Creative Mode>`                    | Checks if the player is in creative mode. If true, displays "Creative Mode", else "Not Creative Mode".                              | `Creative Mode` or `Not Creative Mode`                 |
 | `<velocitab_condition:"%player_world%" == ''nether'':In Nether:Not in Nether>`                                 | Checks if the player is in the Nether. If true, displays "In Nether", else "Not in Nether".                                         | `In Nether` or `Not in Nether`                         |
 | `<velocitab_condition:"%player_biome%" == "DESERT":In Desert:Not in Desert>`                                   | Checks if the player is in a desert biome. If true, displays "In Desert", else "Not in Desert".                                     | `In Desert` or `Not in Desert`                         |
 | `<velocitab_condition:''%player_gamemode%''.contains(''S''):Survival or Spectator:Not Survival or Spectator> ` | Checks if the player is in survival or spectator mode. If true, displays "Survival or Spectator", else "Not Survival or Spectator". | `Survival or Spectator` or `Not Survival or Spectator` |
 | `<velocitab_condition:%player_health% == %target_player_health%:Same health:Not same health> `                 | Checks if the player's health is the same as the target player's health. If true, displays "Same health", else "Not same health".   | `Same health` or `Not same health`                     |
-
 
 ## Table of Conditional Relational Placeholders
 
@@ -35,7 +34,7 @@ Using relational placeholders could be really slow, so it is recommended to not 
 | `<velocitab_rel_condition:%player_ping% <= 50:Good Ping:Bad Ping>`                                                 | Checks if the player's ping is 50 or below. If true, displays "Good Ping", else "Bad Ping".                                         | `Good Ping` or `Bad Ping`                              |
 | `<velocitab_rel_condition:%player_level% >= 30:High Level:Low Level>`                                              | Checks if the player's level is 30 or above. If true, displays "High Level", else "Low Level".                                      | `High Level` or `Low Level`                            |
 | `<velocitab_rel_condition:%player_exp% >= 1000:XP Master:XP Novice>`                                               | Checks if the player has 1000 or more experience points. If true, displays "XP Master", else "XP Novice".                           | `XP Master` or `XP Novice`                             |
-| `<velocitab_rel_condition:"%player_name%" == ''AlexDev03'' OR "%player_name%" == ''William278_'':VelocitabDev:>`   | Checks if the player's name is either "AlexDev03" or "William278". If true, displays "Developer", else "NotDev".                    | `Developer` or `NotDev`                                |                       
+| `<velocitab_rel_condition:"%player_name%" == ''AlexDev03'' OR "%player_name%" == ''William278_'':VelocitabDev:>`   | Checks if the player's name is either "AlexDev03" or "William278". If true, displays "Developer", else "NotDev".                    | `Developer` or `NotDev`                                |\
 | `<velocitab_rel_condition:"%player_gamemode%" == ''CREATIVE'':Creative Mode:Not Creative Mode>`                    | Checks if the player is in creative mode. If true, displays "Creative Mode", else "Not Creative Mode".                              | `Creative Mode` or `Not Creative Mode`                 |
 | `<velocitab_rel_condition:"%player_world%" == ''nether'':In Nether:Not in Nether>`                                 | Checks if the player is in the Nether. If true, displays "In Nether", else "Not in Nether".                                         | `In Nether` or `Not in Nether`                         |
 | `<velocitab_rel_condition:"%player_biome%" == "DESERT":In Desert:Not in Desert>`                                   | Checks if the player is in a desert biome. If true, displays "In Desert", else "Not in Desert".                                     | `In Desert` or `Not in Desert`                         |
@@ -50,7 +49,9 @@ In order to use papi placeholders for target you need to use `''%target_player_n
 If you want to use `:` as a character in the condition or in the true/false value, you need to replace it with `?dp?`. Example: `<velocitab_rel_condition:%player_health% == %target_player_health%:Value?dp?True:Value?dp?False>`.
 
 # Example
+
 If you want to compare audience player's health with target player's health, you can use the following configuration:
+
 ```yaml
 format: "<velocitab_rel_condition:%player_health% == %target_player_health%:Same health:Not same health>"
 ```
