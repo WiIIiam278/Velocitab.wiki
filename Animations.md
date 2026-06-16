@@ -2,7 +2,7 @@ Velocitab lets you create basic animations in the header and footer, which you c
 
 ## Creating basic animations
 
-By default, Velocitab headers/footers are static; only containing a single frame of animation and only updating when a user joins/leaves your server, or when permissions are recalcualated by LuckPerms.
+By default, Velocitab headers/footers are static; only containing a single frame of animation and only updating when a user joins/leaves your server, or when permissions are recalculated by LuckPerms.
 
 ### Adding additional frames of animation
 
@@ -76,7 +76,7 @@ footers:
   - |
     \n<gray>For Velocity proxy servers:</gray>
     <gradient:#1bd96a:#6cffa9>https://modrinth.com/plugin/velocitab</gradient>
-    <gradient:#1bd96a:#6cffa9>https://william278.net/project/veloictab</gradient>'
+    <gradient:#1bd96a:#6cffa9>https://william278.net/project/velocitab</gradient>'
 format: '<gradient:#999:#fff>[%server%] &f%username%</gradient>'
 header_footer_update_rate: 200
 ```
